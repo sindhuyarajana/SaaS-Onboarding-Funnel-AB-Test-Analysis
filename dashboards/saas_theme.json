@@ -1,0 +1,45 @@
+
+{
+  "name": "Modern SaaS Analytics",
+  "dataColors": [
+    "#142D4E",
+    "#247BA0",
+    "#20A39E",
+    "#F4B942",
+    "#8ECAE6",
+    "#64748B",
+    "#8172B2",
+    "#E07A5F"
+  ],
+  "background": "#F3F6FA",
+  "foreground": "#142D4E",
+  "tableAccent": "#20A39E",
+  "good": "#20A39E",
+  "neutral": "#F4B942",
+  "bad": "#D9534F",
+  "maximum": "#20A39E",
+  "center": "#F4B942",
+  "minimum": "#D9534F",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI",
+      "fontSize": 14,
+      "color": "#142D4E"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#142D4E"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#64748B"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#142D4E"
+    }
+  }
+}
